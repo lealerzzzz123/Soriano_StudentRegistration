@@ -1,0 +1,17 @@
+﻿[
+  {
+    "FirstName": "VIcthor",
+    "LastName": "",
+    "MiddleInitial": [
+      "N",
+      "/",
+      "A"
+    ],
+    "BirthDay": "2026-04-16T11:42:33.8009532+08:00",
+    "Gender": "Male",
+    "Address": "Cel",
+    "Course": "DEl",
+    "Year": 12,
+    "ProfilePicture": 0
+  }
+]

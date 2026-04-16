@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Jesse_StudentRegistration/1.0.0": {
+        "runtime": {
+          "Jesse_StudentRegistration.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Jesse_StudentRegistration/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
